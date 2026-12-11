@@ -41,15 +41,12 @@ To understand the sales dataset, find data quality problems, clean the data, and
 
 ## Project Structure
 ```
-Task1/
-├── data/
-│   ├── ApexPlanet_DataAnalytics_Dataset.xlsx   (raw data)
-│   └── cleaned_sales_data.csv                  (cleaned data)
-├── docs/
-│   └── data_dictionary.md
-├── script/
-│   └── data_cleaning.py
-└── README.md
+Task1-Data-Wrangling/
+├── ApexPlanet_DataAnalytics_Dataset.xlsx   (raw dataset)
+├── cleaned_sales_data.csv                  (cleaned dataset)
+├── data_cleaning.ipynb                     (cleaning notebook)
+├── data_dictionary.md                      (column descriptions)
+└── README.md                               (project overview)
 ```
 
 ## How to Run
